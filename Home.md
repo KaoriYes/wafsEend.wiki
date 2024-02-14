@@ -35,5 +35,5 @@ Dit project is gemaakt door:
 | Quinten Kok | 50087 |
 
 ## 📜 License
-Copyright © 2023 Kevin Boere<br>
-Dit project heeft een [MIT](https://github.com/Kboere/web-app-from-scratch-2324/blob/main/LICENSE) license
+Copyright © 2024 WAFS Team<br>
+Dit project heeft een [GNU](https://github.com/KaoriYes/wafsEend/blob/main/LICENSE) license
