@@ -27,7 +27,7 @@ git clone https://github.com/KaoriYes/wafsEend.git
 
 ## ✍🏻 Auteurs
 Dit project is gemaakt door:
-| Naam | studentennummer |
+| Naam | Studentennummer |
 |--------------|------------|
 | Kevin Boere | 500879613 |
 | Lars van Veldhuizen | 500877584 |
