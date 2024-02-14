@@ -3,10 +3,8 @@ In de team app verzamel je de informatie van je teamleden en toon je ze op een t
 
 ## Documentatie (wiki)
 documentatie van dit project kun je vinden in de wiki tab van deze repositorie. hierin vindt je:
-- Documentatie procesverslag
+- Documentatie procesverslag + taakverdeling
 - Documentatie code
-- Project evalutie
-- sources
 
 ## ⚡️ Opdracht
 2. Een TeamApp met een verzameling van alle losse websites van je teamleden
