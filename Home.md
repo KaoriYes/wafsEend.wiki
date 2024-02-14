@@ -27,8 +27,14 @@ git clone https://github.com/KaoriYes/wafsEend.git
 
 ## GEFELICITEERD!🎉  je kunt het WAFS team project gaan gebruiken!
 
-## ✍🏻 Auteur
-Dit project is gemaakt door Kevin Boere
+## ✍🏻 Auteurs
+Dit project is gemaakt door:
+| Naam | studentennummer |
+|--------------|------------|
+| Kevin Boere | 500879613 |
+| Lars van Veldhuizen | 500877584 |
+| Justin Prins | 500877583 |
+| Quinten Kok | 50087 |
 
 ## 📜 License
 Copyright © 2023 Kevin Boere<br>
